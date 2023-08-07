@@ -4,4 +4,7 @@ Welcome to the Amazing wiki!
 # Design Docs
 
 * Feature List
+
 * Schema
+
+* [Wireframe](https://github.com/zachary5939/Amazing/wiki/Wireframe)
