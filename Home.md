@@ -3,8 +3,8 @@ Welcome to the Amazing wiki!
 
 # Design Docs
 
-* Feature List
+* [Feature List](https://github.com/zachary5939/Amazing/wiki/Feature-list)
 
-* Schema
+* [Schema](https://github.com/zachary5939/Amazing/wiki/Schema-Diagram)
 
 * [Wireframe](https://github.com/zachary5939/Amazing/wiki/Wireframe)
