@@ -13,10 +13,14 @@
 
 ## 4. Cart
 * Add products to cart, and purchase them to log it to their account.
-* You can cancel (Delete) your order.
-* You can update your order to have a larger or smaller quantity.
+* Users can remove products from your cart.
+* Users can update their order to have a larger or smaller quantity of a specific product.
 
-## 5. Reviews
+## 5. Purchases
+* Users can purchase items that were added to their cart.
+* Users can view their purchases.
+
+## 6. Reviews
 * Users can leave reviews for products you purchased.
 * You cannot write reviews for products you do not buy.
 * Users delete their own reviews.
