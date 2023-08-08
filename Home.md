@@ -1,5 +1,5 @@
 # Welcome to the Amazing wiki!
-* Future Render Link
+* [Render Link](https://amazoning.onrender.com)
 
 # Design Docs
 
