@@ -56,14 +56,11 @@
 - When I'm on the `/cart` page:
   - I can view the products in my cart and proceed to purchase them, which will log the purchase to my account.
 
-#### Update Order
+#### Update Cart
 
 - As a user, I want to update my order's quantity before purchase.
 - When I'm on the `/cart` page:
   - I can adjust the quantity of products in my cart before proceeding to purchase.
-
-#### Cancel Order
-
 - As a user, I want to cancel my order before completing the purchase.
 - When I'm on the `/cart` page:
   - I can remove products from my cart, effectively canceling the order.
