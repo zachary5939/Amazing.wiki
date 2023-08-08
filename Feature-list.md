@@ -18,7 +18,7 @@
 
 ## 5. Purchases
 * Users can purchase items that were added to their cart.
-* Users can view their purchases.
+* Users can view their previous purchases.
 
 ## 6. Reviews
 * Users can leave reviews for products you purchased.
