@@ -12,21 +12,21 @@
 * Products can be reviewed. (more info below)
 
 ## 4. Cart
-* Add products to cart, and purchase them to log it to their account.
+* Users can only have ten items of one product in their cart at one time.
 * Users can remove products from your cart.
 * Users can update their order to have a larger or smaller quantity of a specific product.
 
-## 5. Purchases
-* Users can purchase items that were added to their cart.
-* Users can view their previous purchases.
-
-## 6. Reviews
+## 5. Reviews
 * Users can leave reviews for products you purchased.
 * You cannot write reviews for products you do not buy.
 * Users delete their own reviews.
 * Users can edit their own reviews.
 
 # Future Features
+
+## Purchases
+* Users can purchase items that were added to their cart.
+* Users can view their previous purchases.
 
 ## Wish lists
 * Users who are logged in can add products to wish lists.
