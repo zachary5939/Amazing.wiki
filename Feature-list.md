@@ -13,7 +13,7 @@
 
 ## 4. Reviews
 * Users can leave reviews for products you have added to your cart.
-* You cannot write reviews for products you do not put in your cart (in a future feature, purchased).
+* You cannot write reviews for products you do not put in your cart (in a future feature, purchased products).
 * Users delete their own reviews.
 * Users can edit their own reviews.
 
