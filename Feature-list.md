@@ -22,6 +22,7 @@
 ## Purchases
 * Users can purchase items that were added to their cart.
 * Users can view their previous purchases.
+* Review products you purchase.
 
 ## Wish lists
 * Users who are logged in can add products to wish lists.
