@@ -6,14 +6,14 @@
 ## 2. Hosting on Render
 
 ## 3. Cart
-* View products and add them to your cart.
+* Users can view their products and add them to their cart.
 * Users can only have ten items of one product in their cart at one time.
-* Users can remove products from your cart.
+* Users can remove products from their cart.
 * Users can update their order to have a larger or smaller quantity of a specific product.
 
 ## 4. Reviews
 * Users can leave reviews for products you have added to your cart.
-* You cannot write reviews for products you do not put in your cart (in a future feature, purchased products).
+* Users cannot write reviews for products you do not put in your cart (in a future feature, purchased products).
 * Users delete their own reviews.
 * Users can edit their own reviews.
 
