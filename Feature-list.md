@@ -23,6 +23,7 @@
 * Users can purchase items that were added to their cart.
 * Users can view their previous purchases.
 * Review products you purchase.
+* Users can archive (delete) their purchase history.
 
 ## Wish lists
 * Users who are logged in can add products to wish lists.
