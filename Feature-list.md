@@ -5,18 +5,14 @@
 
 ## 2. Hosting on Render
 
-## 3. Products
-* Products are viewable as categories.
-* Products can be searched.
+## 3. Cart
+* View products to add them to your cart.
 * Products have descriptions, images, and prices.
-* Products can be reviewed. (more info below)
-
-## 4. Cart
 * Users can only have ten items of one product in their cart at one time.
 * Users can remove products from your cart.
 * Users can update their order to have a larger or smaller quantity of a specific product.
 
-## 5. Reviews
+## 4. Reviews
 * Users can leave reviews for products you purchased.
 * You cannot write reviews for products you do not buy.
 * Users delete their own reviews.
