@@ -6,7 +6,7 @@
 ## 2. Hosting on Render
 
 ## 3. Cart
-* View products to add them to your cart.
+* View products and add them to your cart.
 * Users can only have ten items of one product in their cart at one time.
 * Users can remove products from your cart.
 * Users can update their order to have a larger or smaller quantity of a specific product.
