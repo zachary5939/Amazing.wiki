@@ -7,14 +7,13 @@
 
 ## 3. Cart
 * View products to add them to your cart.
-* Products have descriptions, images, and prices.
 * Users can only have ten items of one product in their cart at one time.
 * Users can remove products from your cart.
 * Users can update their order to have a larger or smaller quantity of a specific product.
 
 ## 4. Reviews
-* Users can leave reviews for products you purchased.
-* You cannot write reviews for products you do not buy.
+* Users can leave reviews for products you have added to your cart.
+* You cannot write reviews for products you do not put in your cart (in a future feature, purchased).
 * Users delete their own reviews.
 * Users can edit their own reviews.
 
