@@ -38,6 +38,3 @@
 
 ## Search
 * Search for products using keywords
-
-## AWS
-* Product information is stored using AWS
