@@ -4,6 +4,7 @@
 * Users cannot use certain features without logging in and purchasing
 
 ## 2. Hosting on Render
+* https://amazoning.onrender.com/
 
 ## 3. Cart
 * Users can view their products and add them to their cart.
