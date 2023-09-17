@@ -7,6 +7,4 @@
 
 * [Schema](https://github.com/zachary5939/Amazing/wiki/Schema-Diagram)
 
-* [Wireframe](https://github.com/zachary5939/Amazing/wiki/Wireframe)
-
 * [User Stories](https://github.com/zachary5939/Amazing/wiki/User-Stories)
