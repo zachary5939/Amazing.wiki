@@ -17,24 +17,17 @@
 * Users delete their own reviews.
 * Users can edit their own reviews.
 
-# Future Features
-
-## Purchases
+## 5. Purchases
 * Users can purchase items that were added to their cart.
 * Users can view their previous purchases.
 * Review products you purchase.
 * Users can archive (delete) their purchase history.
 
-## Wish lists
+## 6. Wish lists
 * Users who are logged in can add products to wish lists.
 * Users can remove items from their wish lists.
 
-## Post Products
-* Users can post their own products for sale onto Amazing.
-* Users can change how much their product costs.
-* Users can delist their products
-
-# Bonus Features
+# Bonus Feature
 
 ## Search
-* Search for products using keywords
+* Search for products using likeness keywords
